@@ -195,6 +195,20 @@
   },
   {
     "id": 10,
+    "name": "Rebel Healthcare",
+    "website": "Rebelhealthcare.org",
+    "scope": "local",
+    "city": "",
+    "hqState": "",
+    "mission": "",
+    "fips": [
+      19153
+    ],
+    "states": [],
+    "networks": []
+  },
+  {
+    "id": 11,
     "name": "Community Services for Children",
     "website": "CSC, Inc",
     "scope": "local",
@@ -214,7 +228,7 @@
     ]
   },
   {
-    "id": 11,
+    "id": 12,
     "name": "Endowment for Health",
     "website": "https://www.endowmentforhealth.org/",
     "scope": "statewide",
@@ -230,7 +244,7 @@
     ]
   },
   {
-    "id": 12,
+    "id": 13,
     "name": "Stories Change Power",
     "website": "https://www.storieschangepower.org",
     "scope": "national",
@@ -247,7 +261,7 @@
     ]
   },
   {
-    "id": 13,
+    "id": 14,
     "name": "OSF HealthCare",
     "website": "",
     "scope": "statewide",
@@ -262,7 +276,7 @@
     "networks": []
   },
   {
-    "id": 14,
+    "id": 15,
     "name": "Primary Health Network",
     "website": "https://www.primary-health.net/",
     "scope": "local",
@@ -278,7 +292,7 @@
     "networks": []
   },
   {
-    "id": 15,
+    "id": 16,
     "name": "Midtown Assistance Center",
     "website": "http://www.midtownassistancecenter.org",
     "scope": "local",
@@ -292,7 +306,7 @@
     "networks": []
   },
   {
-    "id": 16,
+    "id": 17,
     "name": "Elevate Health",
     "website": "www.elevatehealth.org",
     "scope": "local",
@@ -322,7 +336,7 @@
     ]
   },
   {
-    "id": 17,
+    "id": 18,
     "name": "Okanogan Coalition for Health Improvement",
     "website": "https://www.okanoganchi.org/",
     "scope": "local",
@@ -338,7 +352,7 @@
     ]
   },
   {
-    "id": 18,
+    "id": 19,
     "name": "Memorial Health",
     "website": "Memorial.health",
     "scope": "local",
@@ -358,7 +372,7 @@
     "networks": []
   },
   {
-    "id": 19,
+    "id": 20,
     "name": "Institute for People, Place, and Possibility (IP3)",
     "website": "https://www.i-p3.org/",
     "scope": "national",
@@ -382,7 +396,7 @@
     ]
   },
   {
-    "id": 20,
+    "id": 21,
     "name": "Center for Fair Housing",
     "website": "www.sacfh.org",
     "scope": "local",
@@ -411,7 +425,7 @@
     ]
   },
   {
-    "id": 21,
+    "id": 22,
     "name": "Beach Cities Health District",
     "website": "www.bchd.org",
     "scope": "local",
@@ -425,7 +439,7 @@
     "networks": []
   },
   {
-    "id": 22,
+    "id": 23,
     "name": "Yakima Neighborhood Health Services",
     "website": "www.ynhs.org",
     "scope": "local",
@@ -441,7 +455,7 @@
     ]
   },
   {
-    "id": 23,
+    "id": 24,
     "name": "Loma Linda University Health",
     "website": "https://lluh.org/about-us/community-benefit/community-benefit-reports-and-resources",
     "scope": "local",
@@ -461,7 +475,7 @@
     ]
   },
   {
-    "id": 25,
+    "id": 26,
     "name": "Georgia Health Policy Center",
     "website": "ghpc.gsu.edu",
     "scope": "national",
@@ -478,7 +492,7 @@
     ]
   },
   {
-    "id": 26,
+    "id": 27,
     "name": "HealthierHere",
     "website": "https://www.healthierhere.org/",
     "scope": "local",
@@ -504,7 +518,7 @@
     ]
   },
   {
-    "id": 27,
+    "id": 28,
     "name": "BeWellPBC",
     "website": "https://www.bewellpbc.org/",
     "scope": "local",
@@ -521,7 +535,7 @@
     ]
   },
   {
-    "id": 28,
+    "id": 29,
     "name": "ChangeLine",
     "website": "www.changeline.org",
     "scope": "local",
@@ -545,7 +559,7 @@
     ]
   },
   {
-    "id": 29,
+    "id": 30,
     "name": "Civic Commons",
     "website": "www.civic-commons.org",
     "scope": "national",
@@ -562,7 +576,7 @@
     ]
   },
   {
-    "id": 30,
+    "id": 31,
     "name": "Grady Health System",
     "website": "Greadyhealth.org",
     "scope": "local",
@@ -581,7 +595,7 @@
     ]
   },
   {
-    "id": 31,
+    "id": 32,
     "name": "North Sound ACH",
     "website": "northsoundach.org",
     "scope": "local",
@@ -614,7 +628,7 @@
     ]
   },
   {
-    "id": 32,
+    "id": 33,
     "name": "Palm Health Foundation",
     "website": "www.palmhealthfoundation.org",
     "scope": "local",
@@ -632,7 +646,7 @@
     ]
   },
   {
-    "id": 33,
+    "id": 34,
     "name": "The Force for Health Network",
     "website": "www.theforceforhealth.com",
     "scope": "national",
@@ -646,7 +660,7 @@
     ]
   },
   {
-    "id": 34,
+    "id": 35,
     "name": "Stand Up Mobile",
     "website": "www.standupmobile.org",
     "scope": "local",
@@ -667,7 +681,7 @@
     ]
   },
   {
-    "id": 36,
+    "id": 37,
     "name": "Buhl Regional Health Foundation",
     "website": "buhlregionalhealthfoundation.org",
     "scope": "local",
@@ -695,7 +709,7 @@
     ]
   },
   {
-    "id": 37,
+    "id": 38,
     "name": "ThedaCare",
     "website": "Thedacare.org",
     "scope": "local",
@@ -724,7 +738,7 @@
     ]
   },
   {
-    "id": 38,
+    "id": 39,
     "name": "Metroparks Toledo",
     "website": "Metroparks Toledo.com",
     "scope": "local",
@@ -748,7 +762,7 @@
     ]
   },
   {
-    "id": 39,
+    "id": 40,
     "name": "Leading Public Health",
     "website": "LeadingPublicHealth.com",
     "scope": "national",
@@ -770,7 +784,7 @@
     ]
   },
   {
-    "id": 41,
+    "id": 42,
     "name": "Mercy Care",
     "website": "Www.mercyatlanta.org",
     "scope": "local",
@@ -795,7 +809,7 @@
     ]
   },
   {
-    "id": 42,
+    "id": 43,
     "name": "Endowment for Health",
     "website": "www.endowmentforhealth.org",
     "scope": "statewide",
@@ -812,7 +826,7 @@
     ]
   },
   {
-    "id": 43,
+    "id": 44,
     "name": "Thriving Together NCW",
     "website": "thrivingtogether.org",
     "scope": "local",
