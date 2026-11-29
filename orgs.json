@@ -827,6 +827,24 @@
   },
   {
     "id": 44,
+    "name": "sabbatical",
+    "website": "",
+    "scope": "national",
+    "city": "",
+    "hqState": "",
+    "mission": "",
+    "fips": [],
+    "states": [],
+    "networks": [
+      "Better Together America",
+      "Braver Angels",
+      "BLOOM Project",
+      "Citizen-Led Solutions (BA); Thriving America (TA)",
+      "Interfaith Public Health Network (IPHN)"
+    ]
+  },
+  {
+    "id": 45,
     "name": "Thriving Together NCW",
     "website": "thrivingtogether.org",
     "scope": "local",
