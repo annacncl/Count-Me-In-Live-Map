@@ -44,6 +44,16 @@
     "lat": 26.65
   },
   {
+    "id": 131,
+    "name": "Braver Angels, Citizen-Led Solutions",
+    "website": "https://braverangels.org/citizen-led-solutions/",
+    "scale": "nationwide",
+    "fips": [],
+    "states": [],
+    "lng": null,
+    "lat": null
+  },
+  {
     "id": 59,
     "name": "New Pluralists",
     "website": "https://www.newpluralists.org/",
@@ -574,6 +584,16 @@
     "lat": 40.6232
   },
   {
+    "id": 130,
+    "name": "Thriving America",
+    "website": "https://compassionatecitizens.us/",
+    "scale": "nationwide",
+    "fips": [],
+    "states": [],
+    "lng": null,
+    "lat": null
+  },
+  {
     "id": 55,
     "name": "Made by Us",
     "website": "https://historymadebyus.org/",
@@ -700,6 +720,16 @@
     "name": "Connective Tissue",
     "website": "https://theconnectivetissue.us/",
     "scale": "nationwide",
+    "fips": [],
+    "states": [],
+    "lng": null,
+    "lat": null
+  },
+  {
+    "id": 128,
+    "name": "Bloom Project",
+    "website": "https://bloom-project.org/",
+    "scale": "local",
     "fips": [],
     "states": [],
     "lng": null,
@@ -1263,6 +1293,16 @@
     "id": 46,
     "name": "Grand Bargain Project",
     "website": "https://www.grandbargainproject.org/",
+    "scale": "nationwide",
+    "fips": [],
+    "states": [],
+    "lng": null,
+    "lat": null
+  },
+  {
+    "id": 129,
+    "name": "Interfaith Public Health Network",
+    "website": "https://www.iphnetwork.org/",
     "scale": "nationwide",
     "fips": [],
     "states": [],
