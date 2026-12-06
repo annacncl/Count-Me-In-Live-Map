@@ -20,6 +20,16 @@
     "lat": null
   },
   {
+    "id": 132,
+    "name": "Children's Hospital Association",
+    "website": "https://www.childrenshospitals.org/",
+    "scale": "nationwide",
+    "fips": [],
+    "states": [],
+    "lng": null,
+    "lat": null
+  },
+  {
     "id": 60,
     "name": "Othering & Belonging Institute",
     "website": "https://belonging.berkeley.edu/",
@@ -159,6 +169,16 @@
     "name": "National Fair Housing Alliance",
     "website": "https://nationalfairhousing.org/",
     "scale": "nationwide",
+    "fips": [],
+    "states": [],
+    "lng": null,
+    "lat": null
+  },
+  {
+    "id": 134,
+    "name": "Communities of Focus",
+    "website": "https://tpchd.org/health/health-equity/communities-of-focus/",
+    "scale": "local",
     "fips": [],
     "states": [],
     "lng": null,
@@ -632,6 +652,16 @@
     "lat": 40.0
   },
   {
+    "id": 133,
+    "name": "School Friendly Health Systems",
+    "website": "https://www.childrensnational.org/in-the-community/child-health-advocacy-institute/community-affairs/school-partnerships/school-friendly-health-system-framework-faqs",
+    "scale": "nationwide",
+    "fips": [],
+    "states": [],
+    "lng": null,
+    "lat": null
+  },
+  {
     "id": 54,
     "name": "Listen First Coalition",
     "website": "https://www.listenfirstproject.org/",
@@ -1060,6 +1090,20 @@
     "states": [],
     "lng": null,
     "lat": null
+  },
+  {
+    "id": 135,
+    "name": "Pierce County Coordinated Transportation Coalition",
+    "website": "https://www.piercecountywa.gov/4347/Pierce-County-Coordinated-Transp-Coaliti",
+    "scale": "local",
+    "fips": [
+      53053
+    ],
+    "states": [
+      "WA"
+    ],
+    "lng": -121.187,
+    "lat": 47.1318
   },
   {
     "id": 83,
